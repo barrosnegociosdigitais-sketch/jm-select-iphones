@@ -316,3 +316,5 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   .tabs { width: 100%; }
   .tab { flex: 1; padding: 9px 8px; }
 }
+
+.footer .logo__mark { color: #fff; }
